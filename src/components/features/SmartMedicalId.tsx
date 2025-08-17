@@ -37,7 +37,7 @@ export function SmartMedicalId() {
     resolver: zodResolver(medicalProfileSchema),
     defaultValues: {
       name: "",
-      age: undefined,
+      age: "" as any,
       gender: "",
       medicalHistory: "",
       currentMedications: "",
